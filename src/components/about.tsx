@@ -17,7 +17,7 @@ const facts = [
         <a className="text-accent underline-offset-2 hover:underline" href="https://github.com/whitphx/stlite/issues/2187" target="_blank" rel="noopener noreferrer">
           stlite issue #2187
         </a>{" "}
-        (bug report with a live repro)
+        (bug report, fixed upstream in v1.13.0)
       </>
     ),
   },
